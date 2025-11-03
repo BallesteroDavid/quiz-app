@@ -1,0 +1,118 @@
+/* Reset rapide */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Corps de la page */
+body {
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Conteneur principal du quiz */
+.quiz-container {
+  background-color: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Titre */
+.quiz-container h1 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Question */
+.quiz-container p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+/* Liste de réponses */
+.quiz-container ul {
+  list-style: none;
+  margin-top: 1rem;
+  padding: 0;
+}
+
+.quiz-container li {
+  margin-bottom: 0.8rem;
+}
+
+/* Boutons de réponses */
+.quiz-container button {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.quiz-container button:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+/* Message de feedback */
+.quiz-container p.message {
+  margin-top: 1rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+  min-width: 180px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Bonne réponse */
+.quiz-container p.message.correct {
+  color: #28a745;
+  border: 2px solid #28a745;
+  background-color: #e6f4ea;
+}
+
+/* Mauvaise réponse */
+.quiz-container p.message.incorrect {
+  color: #dc3545;
+  border: 2px solid #dc3545;
+  background-color: #fbeaea;
+}
+
+/* Bouton Rejouer le quiz */
+.quiz-container button.reset {
+  margin-top: 1rem;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.quiz-container button.reset:hover {
+  background-color: #218838;
+  transform: scale(1.03);
+}

@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+quizzfrontend/node_modules/
+quizzbackend/node_modules/
+
+# Env files
+*.env
+
+# Logs
+logs/
+*.log
+
+# Vite cache
+dist/
